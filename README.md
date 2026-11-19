@@ -36,3 +36,7 @@
 本定制版基于 KrisGfx 的 [Wireless Device Battery Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor)，内存清理功能借鉴了 Henry++ 的开源项目 [Mem Reduct](https://github.com/henrypp/memreduct)。
 
 本项目采用 **GNU GPL v3 或后续版本**许可。第三方声明见 [installer/THIRD_PARTY_NOTICES.txt](installer/THIRD_PARTY_NOTICES.txt)。
+
+## 作者
+
+**Jerryblack** — [GitHub](https://github.com/jerry-black)

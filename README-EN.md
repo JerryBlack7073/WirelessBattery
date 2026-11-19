@@ -85,3 +85,7 @@ The memory cleaning feature is inspired by **Mem Reduct**, an open-source projec
 To support upstream development, use the author's original channels: [Star the upstream repository](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) · [Ko-fi](https://ko-fi.com/krisgfx) · [PayPal](https://www.paypal.com/paypalme/krisgfx) · [GitHub Sponsors](https://github.com/sponsors/krisgfx9)
 
 This project is licensed under the GNU GPL v3 or later. Copyright and source information for HeadsetControl is in the third-party notices. [Project license](LICENSE) · [Third-party notices](installer/THIRD_PARTY_NOTICES.txt)
+
+## Author
+
+This customized edition is developed and maintained by **Jerryblack**: [GitHub](https://github.com/jerry-black)

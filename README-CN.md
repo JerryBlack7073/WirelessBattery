@@ -83,3 +83,7 @@ Wireless Battery 定制版是一款 Windows 任务栏工具：在任务栏显示
 如果你想支持上游开发，可以通过作者的原渠道： [为上游仓库点 Star](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) · [Ko-fi](https://ko-fi.com/krisgfx) · [PayPal](https://www.paypal.com/paypalme/krisgfx) · [GitHub Sponsors](https://github.com/sponsors/krisgfx9)
 
 本项目采用 GNU GPL v3 或后续版本许可。HeadsetControl 的版权与源码信息见第三方声明。 [项目许可证](LICENSE) · [第三方声明](installer/THIRD_PARTY_NOTICES.txt)
+
+## 作者
+
+本定制版由 **Jerryblack** 开发维护：[GitHub](https://github.com/jerry-black)
