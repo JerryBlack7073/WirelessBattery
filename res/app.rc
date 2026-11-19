@@ -1,0 +1,30 @@
+#include <winver.h>
+
+1 ICON "app.ico"
+1 24 "app.manifest"
+
+// The built-in UI languages: lang\*.txt joined by the build (see src/i18n.cpp).
+LANGS RCDATA "languages.txt"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "Wireless Battery"
+      VALUE "ProductName", "Wireless Battery"
+      VALUE "FileVersion", "1.0.0"
+      VALUE "ProductVersion", "1.0.0"
+      VALUE "OriginalFilename", "WirelessBattery.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END

@@ -1,0 +1,1 @@
+This Wireless Battery installation includes battery and hardware monitoring.

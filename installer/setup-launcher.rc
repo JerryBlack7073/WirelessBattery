@@ -1,0 +1,37 @@
+#include <windows.h>
+#include <winver.h>
+
+1 ICON "app.ico"
+1 24 "app.manifest"
+101 RCDATA "WirelessBatteryPayload.exe"
+
+102 DIALOGEX 0, 0, 302, 95
+STYLE DS_MODALFRAME | DS_CENTER | DS_SETFONT | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Wireless Battery Setup"
+FONT 9, "Segoe UI"
+BEGIN
+  LTEXT "", 1001, 12, 11, 278, 35
+  AUTOCHECKBOX "", 1002, 12, 50, 278, 13, WS_TABSTOP
+  DEFPUSHBUTTON "Continue setup", IDOK, 161, 72, 72, 15
+  PUSHBUTTON "Cancel", IDCANCEL, 239, 72, 51, 15
+END
+
+VS_VERSION_INFO VERSIONINFO
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "Wireless Battery Setup"
+      VALUE "FileVersion", "@VERSION@"
+      VALUE "ProductName", "Wireless Battery"
+      VALUE "ProductVersion", "@VERSION@"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END

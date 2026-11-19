@@ -1,0 +1,16 @@
+This modified edition of Wireless Battery is based on upstream v1.0.8.
+Modified on 2026-11-19 to add hardware monitoring and optional Windows memory cleanup.
+
+Wireless Battery bundles the following third-party software.
+
+HeadsetControl 4.3.0 (headsetcontrol.exe)
+  Copyright (C) the HeadsetControl contributors
+  https://github.com/Sapd/HeadsetControl
+  License: GNU General Public License v3.0 (same text as LICENSE.txt)
+  Corresponding source code:
+    https://github.com/Sapd/HeadsetControl/releases/tag/4.3.0
+    (headsetcontrol-4.3.0.tar.gz is also attached to every Wireless Battery release)
+
+  The binary is the unmodified official release asset
+  headsetcontrol-windows-x86_64.exe,
+  SHA-256 e371da043710ddb8fc70af77f2ccad1cd03f8c6f49ba423e08764ad7a94a3c40.
