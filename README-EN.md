@@ -88,4 +88,4 @@ This project is licensed under the GNU GPL v3 or later. Copyright and source inf
 
 ## Author
 
-This customized edition is developed and maintained by **Jerryblack**: [GitHub](https://github.com/jerry-black)
+This customized edition is developed and maintained by **Jerryblack**: [GitHub](https://github.com/Jerryblack7073)

@@ -86,4 +86,4 @@ Wireless Battery 定制版是一款 Windows 任务栏工具：在任务栏显示
 
 ## 作者
 
-本定制版由 **Jerryblack** 开发维护：[GitHub](https://github.com/jerry-black)
+本定制版由 **Jerryblack** 开发维护：[GitHub](https://github.com/Jerryblack7073)
